@@ -1,2 +1,2 @@
 # backend
-Open server for game
+Open server for game (for now in development)
